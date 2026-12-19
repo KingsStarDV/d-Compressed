@@ -13,7 +13,8 @@ So, i tried and made a simpler one.
 
 ### Wiring Diagram
 
-<img width="2254" height="663" alt="WD" src="https://github.com/user-attachments/assets/ce97edd3-57dc-462a-8ede-fb6d9af124b4" />
+<img width="2254" height="663" alt="WD" src="https://github.com/user-attachments/assets/c6ab1548-705f-4908-b559-3f46d8838d17" />
+
 
 ## Assembly Instructions 
 
