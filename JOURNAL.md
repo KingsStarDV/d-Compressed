@@ -3,11 +3,10 @@ title: "d-Compressed"
 github: "https://github.com/KingsStarDV/d-Compressed"
 description: "a compressed air projectile shooter"
 created_at: "2026-11-01"
-total_time: "8h 42m"
+total_time: "8h 48m"
 ---
 
 # November 1, 2026: Started Design
-<!-- fabricate:entry 1775 -->
 
 so the idea to make a DIY COMPRESSED AIR PROJECTILE SHOOTER,was on my mind since a long time and now i deciding to make it in real life.
 
@@ -32,7 +31,6 @@ I also sourced some parts that are shown in this diagram
 **Total time spent: 1h 30m**
 
 # November 3, 2026: Cad Modelling
-<!-- fabricate:entry 2071 -->
 
 i started with making a CAD model for the project.
 
@@ -86,8 +84,7 @@ Also, extended the barrel holders to give the project a GUN look-
 
 **Total time spent: 5h 30m**
 
-# November 3, 2026 (entry 2): firmware and wiring
-<!-- fabricate:entry 2073 -->
+# November 3, 2026: firmware and wiring
 
 it took me few minutes to create a wiring diagram for the project.
 It is pretty easy to understand by just looking at it-
@@ -111,7 +108,6 @@ i wanted by esp32 to perform these things ( Which i then gave to claude and he h
 **Total time spent: 30m**
 
 # November 27, 2026: Made the Servo LInk
-<!-- fabricate:entry 4043 -->
 
 I tried to make a servo linkage joint to show how the servo is going to slide the hollow rod.!
 well making the shaft was rather the easy part.
@@ -125,3 +121,12 @@ at last i had to drop the idea to show the motion.
 ![](https://fabricate.hackclub-assets.com/48d1c05b2585bb2fae03603994092854230bce7966032acf620967a1a5cf53bc/image-png/Screenshot%202026-11-27%20223519.png)
 
 **Total time spent: 1h 12m**
+
+# December 19, 2026: Updates WD
+
+The only thing remaining to do was to update the wiring diagram.
+it didnt contained any servo motor but the design had one.
+so i edited the wiring diagram .
+![](https://fabricate.hackclub-assets.com/4c4a8e239fe78359aa97349fc33cb4edecb31680fbc9753009660f51bf2c8070/image-png/WD.png)
+
+**Total time spent: 6m**
